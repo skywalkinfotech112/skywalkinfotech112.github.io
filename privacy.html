@@ -5,99 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InviteBox Privacy Policy</title>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            overflow-wrap: anywhere;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-        }
-        .container {
-            background: white;
-            border-radius: 12px;
-            padding: 30px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #2c3e50;
-            border-bottom: 3px solid #3498db;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
-        h2 {
-            color: #34495e;
-            border-left: 4px solid #3498db;
-            padding-left: 10px;
-            margin-top: 25px;
-        }
-        .section {
-            margin-bottom: 25px;
-        }
-        .highlight {
-            background: #f8f9fa;
-            border-left: 4px solid #e74c3c;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 5px;
-        }
-        .privacy-note {
-            font-size: 0.9em;
-            color: #7f8c8d;
-            font-style: italic;
-            margin-top: 10px;
-        }
-        .footer {
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 1px solid #ecf0f1;
-            text-align: center;
-            color: #7f8c8d;
-        }
-        .app-header {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-        .app-logo {
-            width: 150px;
-            height: auto;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-        .last-updated {
-            background: #d4edda;
-            border: 1px solid #c3e6cb;
-            border-radius: 5px;
-            padding: 10px;
-            margin-bottom: 20px;
-            color: #155724;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-        th, td {
-            border: 1px solid #ddd;
-            padding: 12px;
-            text-align: left;
-        }
-        th {
-            background: #f2f2f2;
-            font-weight: bold;
-        }
-        .permission-table th {
-            background: #3498db;
-            color: white;
-        }
-        @media print {
-            body { background: white; }
-            .container { box-shadow: none; }
-        }
-    </style>
+
+:root {
+  color-scheme: light;
+  --bg:#f8f5fc; --surface:#fff; --surface-soft:#f2ebfa;
+  --text:#241b2e; --muted:#776d82; --brand:#4b1a73; --brand-2:#6b3294;
+  --border:#e9e0f1; --shadow:0 8px 22px rgba(73,31,108,.11),0 2px 5px rgba(73,31,108,.06);
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:0;padding:0;background:var(--bg);color:var(--text);font:15px/1.72 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+.container{width:min(100% - 32px,760px);margin:28px auto 52px;padding:0;background:transparent;border-radius:0;box-shadow:none}
+.app-header{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center;margin:0 0 20px;padding:34px 20px 38px;color:#fff;background:linear-gradient(125deg,#48166f 0%,#61258a 58%,#7b3ca0 100%);border-radius:0 0 28px 28px;box-shadow:0 8px 22px rgba(73,31,108,.18)}
+.app-header:before,.app-header:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.app-header:before{width:230px;height:230px;top:-155px;left:-65px}.app-header:after{width:190px;height:190px;right:-80px;bottom:-130px}
+.app-logo{position:relative;z-index:1;width:66px!important;height:66px;object-fit:cover;border-radius:18px;padding:5px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);box-shadow:0 5px 16px rgba(20,5,35,.2)}
+h1{position:relative;z-index:1;margin:0;color:#fff;font-size:clamp(1.55rem,5vw,2rem);line-height:1.25;font-weight:750;letter-spacing:-.035em;border:0;padding:0}
+.last-updated{padding:17px 19px;margin:0 0 18px;background:linear-gradient(145deg,#fff 0%,#fbf8ff 100%);color:var(--muted);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);line-height:1.85}
+.last-updated strong{color:var(--brand)}
+.section{margin:0 0 18px;padding:17px 19px 18px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+h2{margin:0 0 12px;padding:0 0 0 12px;border:0;border-left:4px solid var(--brand-2);color:var(--brand);font-size:1.15rem;line-height:1.4;font-weight:750;letter-spacing:-.015em;scroll-margin-top:18px}
+h3{margin:16px 0 8px;color:var(--brand);font-size:1rem;line-height:1.45}
+p{margin:0 0 11px}p:last-child{margin-bottom:0}
+ul,ol{margin:8px 0 10px;padding-left:23px}li{margin:6px 0;padding-left:2px}li::marker{color:var(--brand-2)}
+.highlight{margin:14px 0 2px;padding:14px 16px;background:#f2ebfa;border:1px solid #e5d8f0;border-left:4px solid var(--brand-2);border-radius:12px;color:var(--brand)}
+.privacy-note{margin:14px 0 2px;padding:13px 15px;background:#f8f4fc;border:1px solid var(--border);border-radius:12px;color:var(--muted);font-size:.92rem;font-style:normal}
+.footer{margin:20px 0 0;padding:20px;background:linear-gradient(145deg,#fff 0%,#fbf8ff 100%);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);text-align:center;color:var(--muted)}
+a{color:var(--brand-2);font-weight:650;text-underline-offset:3px}a:hover{color:var(--brand)}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:14px 0 4px;border:1px solid var(--border);border-radius:13px;overflow:hidden;font-size:.92rem}
+th,td{padding:11px 12px;text-align:left;vertical-align:top;border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
+th:last-child,td:last-child{border-right:0}tbody tr:last-child td{border-bottom:0}
+th,.permission-table th{background:var(--brand);color:#fff;font-weight:700}
+tbody tr:nth-child(even){background:#faf7fd}
+@media(min-width:620px){.app-header{padding:42px 24px 44px}.container{margin-top:28px}}
+@media(max-width:520px){.container{width:calc(100% - 24px);margin:16px auto 36px}.app-header{padding:28px 16px 32px}.section{padding:15px}.last-updated{padding:15px}.permission-table{display:block;overflow-x:auto;white-space:normal}}
+@media print{body{background:#fff}.app-header{border-radius:0;box-shadow:none;print-color-adjust:exact}.section,.last-updated,.footer{box-shadow:none;break-inside:avoid}a{color:inherit}}
+
+
+.contents{padding:17px 19px 18px;margin:0 0 20px;background:linear-gradient(145deg,#fff 0%,#fbf8ff 100%);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.contents h2{margin:0 0 12px;padding:0;border:0;color:var(--brand);font-size:1.12rem}
+.contents ol{list-style:none;counter-reset:contents;display:grid;grid-template-columns:1fr;gap:8px;margin:0;padding:0}
+.contents li{margin:0;counter-increment:contents}
+.contents a{display:block;position:relative;padding:9px 12px 9px 39px;color:var(--text);text-decoration:none;font-size:.92rem;font-weight:550;background:var(--surface-soft);border:1px solid #eee5f6;border-radius:12px}
+.contents a:before{content:counter(contents);position:absolute;left:11px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:20px;height:20px;border-radius:7px;color:#fff;background:var(--brand);font-size:.72rem;font-weight:700}
+.contents a:hover{background:#eaddf3}
+@media(min-width:620px){.contents ol{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
     <div class="container">
@@ -112,8 +66,10 @@
             <strong>Operator:</strong> Vipul Tejani (Skywalk Infotech), Surat, Gujarat, India
         </div>
 
+        <nav class="contents" aria-label="Privacy Policy contents"><h2>Contents</h2><ol><li><a href="#privacy-s1">1. Our Core Privacy Principle</a></li><li><a href="#privacy-s2">2. Information We Collect and Process</a></li><li><a href="#privacy-s3">3. Device Permissions We Request</a></li><li><a href="#privacy-s4">4. How We Use Information</a></li><li><a href="#privacy-s5">5. Third-Party Services & SDKs</a></li><li><a href="#privacy-s6">6. Deleting Your Account and Data</a></li></ol></nav>
+
         <div class="section">
-            <h2>1. Our Core Privacy Principle</h2>
+            <h2 id="privacy-s1">1. Our Core Privacy Principle</h2>
             <p>InviteBox is designed to help you organize invitation cards and remember events without invading your privacy.</p>
             <ul>
                 <li>We <strong>only</strong> process invitation images or PDF files that you explicitly select, capture, share, or open with InviteBox.</li>
@@ -123,7 +79,7 @@
         </div>
 
         <div class="section">
-            <h2>2. Information We Collect and Process</h2>
+            <h2 id="privacy-s2">2. Information We Collect and Process</h2>
             <h3>A. Invitation Files & Event Data (User-Provided)</h3>
             <p>When you capture a photo, choose an image or PDF, or share/open a file in InviteBox, we may process:</p>
             <ul>
@@ -135,7 +91,7 @@
         </div>
 
         <div class="section">
-            <h2>3. Device Permissions We Request</h2>
+            <h2 id="privacy-s3">3. Device Permissions We Request</h2>
             <table class="permission-table">
                 <thead>
                     <tr>
@@ -170,7 +126,7 @@
         </div>
 
         <div class="section">
-            <h2>4. How We Use Information</h2>
+            <h2 id="privacy-s4">4. How We Use Information</h2>
             <p>We use the information described above to:</p>
             <ol>
                 <li>Extract scheduled event details from invitation images or PDFs you submit.</li>
@@ -186,7 +142,7 @@
         </div>
 
         <div class="section">
-            <h2>5. Third-Party Services & SDKs</h2>
+            <h2 id="privacy-s5">5. Third-Party Services & SDKs</h2>
             <p>InviteBox integrates the following third-party services:</p>
             <ul>
                 <li><strong>Google Firebase</strong> — Authentication, Cloud Firestore, Analytics, Crashlytics</li>
@@ -198,7 +154,7 @@
         </div>
 
         <div class="section">
-            <h2>6. Deleting Your Account and Data</h2>
+            <h2 id="privacy-s6">6. Deleting Your Account and Data</h2>
             <p>In the App, go to <strong>Profile &amp; Settings → Delete Account &amp; Data</strong>. You can also email <a href="mailto:skywalkinfotech112@gmail.com">skywalkinfotech112@gmail.com</a> to request deletion. Uninstalling the App does not delete your account or cloud backups.</p>
         </div>
 
